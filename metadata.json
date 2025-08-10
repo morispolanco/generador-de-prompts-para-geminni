@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Prompts para Gemini",
+  "description": "Una aplicación que recibe una descripción en lenguaje natural y genera automáticamente un prompt detallado y estructurado para que Google Gemini desarrolle una aplicación.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
